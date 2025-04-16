@@ -33,5 +33,4 @@
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
 ## 📈 GitHub Stats
-![Total contributions](https://github-readme-streak-stats.herokuapp.com/?user=GoDn76)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=GoDn76&layout=compact&theme=vision-friendly-dark)

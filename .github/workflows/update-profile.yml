@@ -1,0 +1,46 @@
+name: Update Profile SVGs
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "assets/**"
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Build profile SVGs and sync README
+        run: node scripts/build.mjs
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GH_PAT || github.token }}
+
+      - name: Commit and push updated SVGs
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add assets/ README.md
+            git commit -m "chore: update profile SVGs [skip ci]"
+            git push
+          else
+            echo "No SVG or README changes to commit."
+          fi

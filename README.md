@@ -1,89 +1,117 @@
-<h1 align="center">Hi there 👋, I'm Gaurav Urmaliya</h1>
-<h2 align="center">Java Developer • Microservices • Spring Boot Enthusiast</h2>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <img src="./assets/banner-light.svg" width="100%" alt="GAURAV URMALIYA (GoDn76) — Java backend engineer building distributed Spring Boot microservices, Redis pipelines, and open-source systems." />
+  </picture>
+</p>
 
-<div id="socials" align="center">
-     <a href="https://www.linkedin.com/in/gaurav-urmaliya/">
-         <img src="https://user-images.githubusercontent.com/76098066/186728913-a66ef85f-4644-4e3a-b847-98309c8cff42.svg" height="40px">
-     </a>
-     <a href="https://x.com/godn__">
-         <img src="https://user-images.githubusercontent.com/76098066/186728901-a4d90f01-2cdf-45c1-a1b3-73467c3d2698.svg" height="40px">
-     </a>
-     <a href="https://github.com/GoDn76">
-         <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white">
-     </a>
-</div>
+<p>
+  <a href="https://gaurav-port.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-portfolio-dark.svg" />
+      <img src="./assets/link-portfolio-light.svg" alt="Portfolio" />
+    </picture>
+  </a>
+  <a href="https://www.linkedin.com/in/gaurav-urmaliya/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg" />
+      <img src="./assets/link-linkedin-light.svg" alt="LinkedIn" />
+    </picture>
+  </a>
+  <a href="https://x.com/godn__">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-x-dark.svg" />
+      <img src="./assets/link-x-light.svg" alt="X" />
+    </picture>
+  </a>
+  <a href="mailto:godncraft7610tube@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg" />
+      <img src="./assets/link-email-light.svg" alt="Email" />
+    </picture>
+  </a>
+</p>
 
----
+<!-- AI-STATUS:START -->
+> **GAURAV URMALIYA** · **Current Focus** · Shipping distributed Spring Boot microservices, Redis event pipelines, and open-source Java tooling.
+<!-- AI-STATUS:END -->
 
-## 🚀 About Me
-- 🔭 Passionate about **Backend Development & Distributed Systems**
-- ⚙️ Skilled in **Spring Boot, Microservices, Cloud & DevOps**
-- 🛠 Currently building production-ready microservices  
-- 📚 Exploring **Blockchain + Web3 + Distributed Ledgers**
-- 🎯 Goal: Become a **high-level architect & backend specialist**
+<br />
 
----
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-backend-dark.svg" />
+    <img src="./assets/stack-backend-light.svg" width="410" alt="Languages: Java, Python, JavaScript, TypeScript, SQL, C++, Rust. Backend and data: Spring Boot, Hibernate, Microservices, Redis, PostgreSQL, MySQL." />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-infra-dark.svg" />
+    <img src="./assets/stack-infra-light.svg" width="410" alt="Cloud and DevOps: Docker, Eureka Server, API Gateway, GitHub Actions, Cloudflare R2, Linux. Testing and frontend: JUnit 5, Maven, JMeter, React, Git." />
+  </picture>
+</p>
 
-## 💼 Technical Skills
+<br />
 
-### 🖥️ Languages & Frameworks  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+<!-- PROJECTS:START -->
+<p>
+  <a href="https://github.com/GoDn76/JStratusD">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-1-dark.svg" />
+      <img src="./assets/work-1-light.svg" width="410" alt="JStratusD: Open-source repository on GitHub." />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/GoDn76/RTC">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-2-dark.svg" />
+      <img src="./assets/work-2-light.svg" width="410" alt="RTC: A Real Time Chat Application 👍" />
+    </picture>
+  </a>
+</p>
 
-### ☁️ Cloud & Database  
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+<p>
+  <a href="https://github.com/GoDn76/AutoSRE">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-3-dark.svg" />
+      <img src="./assets/work-3-light.svg" width="410" alt="AutoSRE: Open-source repository on GitHub." />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/GoDn76/Gateway-Discovery-Auth">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/work-4-dark.svg" />
+      <img src="./assets/work-4-light.svg" width="410" alt="Gateway-Discovery-Auth: This is a Microservices Backend for a health related application" />
+    </picture>
+  </a>
+</p>
+<!-- PROJECTS:END -->
 
-### 🎨 Design & Editing  
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
-![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white)
-![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white)
+<br />
 
-### 🔧 Tools  
-![VS Code Insiders](https://img.shields.io/badge/VS%20Code%20Insiders-35b393.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-total-dark.svg" />
+    <img src="./assets/contributions-total-light.svg" width="410" alt="All-time contributions and activity breakdown" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-years-dark.svg" />
+    <img src="./assets/contributions-years-light.svg" width="410" alt="Contributions by year" />
+  </picture>
+</p>
 
----
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/chess-contrib-dark.svg" />
+    <img src="./assets/chess-contrib-light.svg" width="100%" alt="6-Month 3D Checkered Chess Contribution Board with Patrolling Snake Pawn" />
+  </picture>
+</p>
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-### 🔥 Streak Stats  
-<img src="https://streak-stats.demolab.com?user=GoDn76&theme=tokyonight&hide_border=true" />
-
-### 📈 Language Overview  
-![Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GoDn76&theme=tokyonight)
-
-
-
-</div>
-
----
-
-## 🧰 Tech Stack Summary
-- 🟩 **Backend:** Java, Spring Boot, Microservices  
-- 🟦 **Cloud:** Docker, Docker Compose, Cloud Deployments  
-- 🟧 **Tools:** GitHub, Linux, VS Code & IntelliJ  
-- 🟪 **Database:** MySQL, MongoDB  
-- 🟥 **Special Interests:** Systems Design, Blockchain, Distributed Patterns  
-
----
-
-## ✨ Visitor Count  
-![Visitor Count](https://komarev.com/ghpvc/?username=GoDn76&color=blue)
-
----
-
-## 💬 Connect With Me  
-If you want to collaborate, discuss backend architecture, or have project ideas—feel free to reach out!
-
----
-
-### ⭐ If you like my work, consider giving a star to my repositories!
-
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/views-dark.svg" />
+    <img src="./assets/views-light.svg" alt="Profile views" />
+  </picture>
+  <!-- Invisible: counts each profile view. The card above displays the total. -->
+  <img src="https://komarev.com/ghpvc/?username=GoDn76&style=pixel" width="1" height="1" alt="" />
+</p>

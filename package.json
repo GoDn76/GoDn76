@@ -1,0 +1,11 @@
+{
+  "name": "godn76-profile",
+  "private": true,
+  "type": "module",
+  "description": "Obsidian & Gold theme-adaptive SVG graphics, live GitHub GraphQL cards, and 3D chess contribution board for GoDn76.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "static": "node scripts/build.mjs static",
+    "live": "node scripts/build.mjs live"
+  }
+}
